@@ -1,0 +1,196 @@
+/* ==========================
+   GLOBAL
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f1e8;
+    color:#222;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar{
+    background:#f5f1e8;
+    border-bottom:2px solid #222;
+    padding:20px 0;
+}
+
+.navbar-brand{
+    font-size:34px;
+    font-weight:800;
+}
+
+.navbar-brand span{
+    color:#d33;
+}
+
+.nav-link{
+    color:#222;
+    font-weight:600;
+    margin:0 12px;
+}
+
+.nav-link:hover{
+    color:#d33;
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+.btn-outline-dark{
+    border:2px solid #222;
+    font-weight:600;
+}
+
+.btn-dark{
+    background:#222;
+    border:2px solid #222;
+}
+
+/* ==========================
+   PRODUK
+========================== */
+
+.produk{
+    padding:60px 0;
+}
+
+.produk-card{
+    background:#fffdf8;
+    border:2px solid #222;
+    border-radius:18px;
+    overflow:hidden;
+    transition:.3s;
+    height:100%;
+}
+
+.produk-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(0,0,0,.12);
+}
+
+.produk-img{
+    height:260px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-bottom:2px dashed #ddd;
+    background:#faf7f1;
+}
+
+.produk-img img{
+    width:150px;
+}
+
+/* ==========================
+   ISI PRODUK
+========================== */
+
+.produk-body{
+    padding:22px;
+}
+
+.label{
+    color:#999;
+    font-size:12px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.produk-body h4{
+    font-size:30px;
+    font-weight:800;
+    margin:10px 0 18px;
+}
+
+.ukuran{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.ukuran span{
+    width:42px;
+    height:42px;
+    border:2px solid #222;
+    border-radius:8px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.ukuran span.active{
+    background:#222;
+    color:white;
+}
+
+.harga{
+    font-size:30px;
+    font-weight:700;
+}
+
+.bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:20px;
+}
+
+.plus{
+    width:48px;
+    height:48px;
+    border:2px solid #222;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.plus:hover{
+    background:#222;
+    color:white;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:992px){
+
+.produk-card{
+margin-bottom:25px;
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar-brand{
+font-size:28px;
+}
+
+.produk-body h4{
+font-size:24px;
+}
+
+.harga{
+font-size:24px;
+}
+
+}

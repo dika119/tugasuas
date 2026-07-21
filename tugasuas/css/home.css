@@ -1,0 +1,442 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f7f3eb;
+    color:#222;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    background:#f7f3eb;
+    padding:18px 0;
+    border-bottom:1px solid #ddd;
+    z-index:999;
+}
+
+.navbar-brand{
+    font-size:30px;
+    font-weight:800;
+    color:#111;
+}
+
+.navbar-brand span{
+    color:#d9534f;
+}
+
+.nav-link{
+    color:#222 !important;
+    font-weight:500;
+    margin:0 10px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#d9534f !important;
+}
+
+.btn-dark{
+    border-radius:12px;
+    padding:10px 22px;
+}
+
+/* =========================
+   RUNNING TEXT
+========================= */
+
+.marquee{
+    margin-top:82px;
+    background:#111;
+    color:#fff;
+    overflow:hidden;
+    white-space:nowrap;
+    padding:12px 0;
+}
+
+.track{
+    display:inline-block;
+    animation:jalan 20s linear infinite;
+}
+
+.track span{
+    margin-right:80px;
+}
+
+@keyframes jalan{
+
+0%{
+transform:translateX(0);
+}
+
+100%{
+transform:translateX(-50%);
+}
+
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    padding:90px 0;
+}
+
+.badge-distro{
+
+display:inline-block;
+
+padding:10px 18px;
+
+border:2px solid #d9534f;
+
+border-radius:50px;
+
+color:#d9534f;
+
+font-weight:600;
+
+margin-bottom:25px;
+
+}
+
+.hero h1{
+
+font-size:72px;
+
+font-weight:800;
+
+line-height:1.1;
+
+}
+
+.hero h1 span{
+
+color:#d9534f;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+color:#666;
+
+margin-top:20px;
+
+margin-bottom:30px;
+
+}
+
+.hero-img{
+
+max-width:100%;
+
+transition:.5s;
+
+}
+
+.hero-img:hover{
+
+transform:scale(1.05);
+
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn-dark{
+
+background:#111;
+
+border:none;
+
+padding:13px 28px;
+
+}
+
+.btn-dark:hover{
+
+background:#d9534f;
+
+}
+
+.btn-outline-dark{
+
+padding:13px 28px;
+
+}
+
+/* =========================
+   PRODUK
+========================= */
+
+.produk{
+
+padding:80px 0;
+
+}
+
+.produk h2{
+
+font-size:42px;
+
+font-weight:700;
+
+margin-bottom:15px;
+
+}
+
+.produk p{
+
+color:#666;
+
+}
+
+.produk-card{
+
+border:none;
+
+border-radius:20px;
+
+overflow:hidden;
+
+transition:.3s;
+
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+.produk-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.produk-card img{
+
+height:320px;
+
+object-fit:cover;
+
+}
+
+.card-body{
+
+padding:25px;
+
+}
+
+.card-body h5{
+
+font-weight:700;
+
+margin-bottom:15px;
+
+}
+
+.harga{
+
+font-size:24px;
+
+font-weight:700;
+
+color:#d9534f;
+
+}
+
+.ukuran{
+
+margin-top:15px;
+
+}
+
+.ukuran span{
+
+display:inline-block;
+
+padding:6px 12px;
+
+border:1px solid #ccc;
+
+border-radius:8px;
+
+margin:4px;
+
+font-size:14px;
+
+}
+
+/* =========================
+   PROMO
+========================= */
+
+.promo{
+
+padding:70px 0;
+
+}
+
+.promo-box{
+
+background:#d9534f;
+
+color:#fff;
+
+padding:60px;
+
+border-radius:25px;
+
+text-align:center;
+
+}
+
+.promo-box h2{
+
+font-weight:700;
+
+margin-bottom:15px;
+
+}
+
+.promo-box .btn{
+
+margin-top:20px;
+
+border-radius:12px;
+
+}
+
+/* =========================
+   KEUNGGULAN
+========================= */
+
+section .col-md-4 h1{
+
+font-size:55px;
+
+}
+
+section .col-md-4 h4{
+
+font-weight:700;
+
+margin-top:15px;
+
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+
+background:#111;
+
+color:#fff;
+
+padding:70px 0 30px;
+
+margin-top:60px;
+
+}
+
+footer h3{
+
+font-weight:800;
+
+}
+
+footer h3 span{
+
+color:#d9534f;
+
+}
+
+footer h5{
+
+margin-bottom:20px;
+
+}
+
+footer hr{
+
+margin:35px 0;
+
+border-color:#444;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:991px){
+
+.hero{
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:48px;
+
+}
+
+.hero-img{
+
+margin-top:40px;
+
+}
+
+.navbar-nav{
+
+text-align:center;
+
+margin-top:20px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero h1{
+
+font-size:38px;
+
+}
+
+.produk h2{
+
+font-size:32px;
+
+}
+
+.badge-distro{
+
+font-size:14px;
+
+}
+
+}
